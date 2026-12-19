@@ -1,0 +1,3 @@
+# StockGlance
+Native Android watchlist and home screen widget. Add NSE symbols (default .NS) or BSE codes (.BO). Quotes use an unofficial Yahoo Finance chart endpoint; availability, delay and accuracy are not guaranteed. Quote timestamps are exchange data timestamps shown in device local time. No account required. Watchlist stored locally. Widget displays first three stocks, refreshes approximately every 30 minutes subject to Android scheduling, and has a manual refresh button. For personal informational use only.
+Build: JDK 17, Android SDK 35, Gradle 8.9; run gradle :app:assembleDebug. GitHub Actions uploads a debug APK ZIP artifact. Debug signing is for testing, not Play Store distribution. Unzip and install APK on Android 6+.
